@@ -1,5 +1,3 @@
-# Installation
-
 Creamy only has three-step installation process to have your Creamy CRM up and running in just minutes.
 
 ## Step 1
