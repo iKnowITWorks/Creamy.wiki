@@ -5,7 +5,7 @@ Go to the web root directory where you want to install the Creamy CRM and then c
 
     cd /var/www/html
     
-    git clone https://github.com/iKnowITWorks/CreamyCRM creamy
+    git clone https://github.com/iKnowITWorks/Creamy creamy
 
 ## Step 2
 Create a new database to be used by the CRM:
